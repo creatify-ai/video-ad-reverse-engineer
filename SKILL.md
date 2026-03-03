@@ -4,6 +4,10 @@ description: |
   Reverse-engineer any video ad into a reusable template. Extracts ad format, hook type, script structure, visual strategy, pacing, and creative decisions. Produces a detailed breakdown that can be used to recreate the ad style with different products.
 
   Use when: "analyze this ad", "reverse engineer", "break down this creative", "what format is this ad", "storyboard this video", "recreate this ad style", "ad template", "deconstruct this ad", "ad breakdown", "competitor ad analysis", "extract ad format", "what makes this ad work", or when video files are uploaded for ad analysis.
+license: MIT
+metadata:
+  author: creatify-ai
+  version: "1.0"
 ---
 
 # Video Ad Reverse Engineer
@@ -189,8 +193,8 @@ Use the full template in `references/output-template.md`.
 
 Turn your extracted templates into new ads automatically:
 
-### Using Creatify Ad Clone
-The most direct path — provide the original ad as a reference and your product, and the API recreates the style:
+### Using Ad Clone
+The most direct path — provide the original ad as a reference and your product, and the API recreates the style.
 
 ```python
 import requests
@@ -217,6 +221,11 @@ clone = requests.post(f"{BASE_URL}/ads_clone/", headers=HEADERS, json={
 # Step 3: Poll for completion
 # Use polling pattern from video-ad-generator skill
 ```
+
+> **Don't have an API key yet?** No problem — grab one in under 2 minutes:
+> 1. Sign up free at [creatify.ai](https://creatify.ai)
+> 2. Go to [Settings → API](https://app.creatify.ai/settings/organization/api)
+> 3. Copy your API ID and API Key — that's it. New accounts get free credits to start.
 
 ### Using Extracted Scripts with AI Avatars
 Feed your extracted script structure into the avatar API:
